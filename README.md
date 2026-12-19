@@ -1,6 +1,6 @@
 # حزمة سكيلات إنستجرام
 
-نسخة عربية الدليل لحزمة **Instagram Agent Skill** المفتوحة المصدر. الحزمة تحتوي على ١٣ سكيلًا وملفاتها الأصلية، بما فيها أدوات Python وملف `templates/voice.md` ورخصة MIT. الملفات الأصلية باقية كما هي، باستثناء إضافة هذا القسم العربي إلى بداية README.
+ده دليل عربي مختصر لحزمة **Instagram Agent Skill** المفتوحة المصدر. الحزمة تحتوي على ١٣ سكيلًا وملفاتها الأصلية، بما فيها أدوات Python وملف `templates/voice.md` ورخصة MIT. الملفات الأصلية باقية كما هي، باستثناء إضافة هذا القسم العربي إلى بداية README.
 
 المصدر: [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) · الرخصة: MIT، راجع `LICENSE`.
 
